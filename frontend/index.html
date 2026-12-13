@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSecOps Monitoring Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>⚡ DevSecOps</h2>
+        <p class="subtitle">Automation Platform</p>
+
+        <nav>
+            <a href="#overview" class="active">Dashboard</a>
+            <a href="#pipeline">CI/CD Pipeline</a>
+            <a href="#tools">Technology Stack</a>
+            <a href="#health">Application Health</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            End-to-End DevSecOps Platform
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>DevSecOps Dashboard</h1>
+                <p>Monitor your CI/CD infrastructure and deployments.</p>
+            </div>
+            <span class="live-status">● System Monitor</span>
+        </header>
+
+        <section id="overview">
+            <h2>Overview</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p>Total Technologies</p>
+                    <h2>6</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Configured</p>
+                    <h2 id="configuredCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingCount">6</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Application Status</p>
+                    <h2 id="appStatus">Checking...</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="pipeline">
+            <h2>CI/CD Pipeline</h2>
+            <div class="pipeline-card">
+                <div class="pipeline-step">GitHub</div>
+                <span>→</span>
+                <div class="pipeline-step">GitHub Actions</div>
+                <span>→</span>
+                <div class="pipeline-step">Jenkins</div>
+                <span>→</span>
+                <div class="pipeline-step">SonarQube</div>
+                <span>→</span>
+                <div class="pipeline-step">Docker</div>
+                <span>→</span>
+                <div class="pipeline-step">Kubernetes</div>
+            </div>
+            <p class="note">Pipeline architecture — integrations will be activated as each tool is configured.</p>
+        </section>
+
+        <section id="tools">
+            <h2>Technology Stack</h2>
+            <div class="tools-grid" id="toolsGrid">
+                <p>Loading technology status...</p>
+            </div>
+        </section>
+
+        <section id="health">
+            <h2>Application Health</h2>
+            <div class="health-card">
+                <p>Backend API: <strong id="backendStatus">Checking...</strong></p>
+                <p>Server Uptime: <strong id="uptime">--</strong></p>
+                <p>Last Checked: <strong id="lastChecked">--</strong></p>
+                <button onclick="loadDashboard()">Refresh Status</button>
+            </div>
+        </section>
+
+        <footer>
+            End-to-End DevSecOps Automation and Kubernetes Deployment Platform
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
